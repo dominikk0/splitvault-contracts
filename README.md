@@ -198,3 +198,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full contribution guide.
 
 <!-- handsoff-issue-410 -->
 - #410: Check non-eligible claim attempts preserve fallback escrow accounting
+
+<!-- handsoff-issue-411 -->
+- #411: Verify invoice-level milestone reads after taking a settlement archive
