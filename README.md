@@ -201,3 +201,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full contribution guide.
 
 <!-- handsoff-issue-411 -->
 - #411: Verify invoice-level milestone reads after taking a settlement archive
+
+<!-- handsoff-issue-416 -->
+- #416: Explain the units and aging of the time-weighted funding rate
