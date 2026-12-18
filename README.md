@@ -204,3 +204,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full contribution guide.
 
 <!-- handsoff-issue-416 -->
 - #416: Explain the units and aging of the time-weighted funding rate
+
+<!-- handsoff-issue-418 -->
+- #418: Assert fee waiver policy remains independent across Split instances
